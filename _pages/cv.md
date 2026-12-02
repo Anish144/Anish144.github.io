@@ -10,4 +10,4 @@ redirect_from:
 {% include base_path %}
 
 
-[Download CV here.](http://Anish144.github.io/files/Anish_Dhir_CV_Nov.pdf)
+[Download CV here.](http://Anish144.github.io/files/Anish_Dhir_CV_Oct2026.pdf)

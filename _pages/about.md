@@ -22,20 +22,15 @@ I also explore how insights from deep-learning theory (scaling theory), diffusio
 I am keen to collaborate on these ideas and in applying these ideas to impactful problems.
 
 
-A non-exhaustive list of topics I am interested in:
-- Causality: causal discovery, effect estimation, causal representation learning
-- Model selection: Bayesian model selection, MDL
-- Bayesian methods: Bayesian deep learning, Gaussian processes, probabilistic models, inference methods
-- Generative models: Neural processes, Diffusion, flow matching
-- Deep learning: Local learning rules, generalisation, scaling theory, NTK, Tensor Programs, foundation models
-- Information theory: Kolmogorov complexity, information bottleneck
-
-
 News
 ======
+- Sep 2026: Two papers accepted at NeurIPS 2026. In "PRIM: Meta-Learned Bayesian Root Cause Analysis", we build a foundation model for root cause analysis.
+In "Why Routers Freeze: Infinite Width Learning Dynamics for Mixture of Experts", we use Tensor Programs to show that MoE routers stay frozen in the infinite-width limit, and that TopK routing acts as a key symmetry breaker.
+- Mar 2026: Started as a Research Fellow at the [Gatsby Computational Neuroscience Unit](https://www.ucl.ac.uk/life-sciences/gatsby) with Arthur Gretton and Jason Hartford.
+- Jan 2026: "Use what you know: Causal foundation models with partial graphs" accepted at ICML 2026. We show how to condition on partial causal information in causal foundation models, so a single model can identify interventional distributions when possible and remain uncertain otherwise.
 - Sep 2025: The full version of "Estimating Interventional Distributions with Uncertain Causal Graphs through Meta-Learning" accepted at NeurIPS 2025.
-- July 2025: "Estimating Interventional Distributions with Uncertain Causal Graphs through Meta-Learning" accepted at the Scaling Up Intervention Models workshop at ICML 2025. We show that meta-learning enables accurate learning of interventional distributions directly from data, taking model uncertainty (causal structure and mechanism) into account.
-- May 2025: "Continuous Bayesian Model Selection for Multivariate Causal Discovery accepted at ICML 2025. We show that in the multivariate setting Bayesian model selection outperforms other methods in observational causal discovery tasks.
-- March 2025: Won the [G-Research Early Career Researcher Grant](https://www.gresearch.com/news/g-research-march-2025-grant-winners/).
+- Jul 2025: "Estimating Interventional Distributions with Uncertain Causal Graphs through Meta-Learning" accepted at the Scaling Up Intervention Models workshop at ICML 2025. We show that meta-learning enables accurate learning of interventional distributions directly from data, taking model uncertainty (causal structure and mechanism) into account.
+- May 2025: "Continuous Bayesian Model Selection for Multivariate Causal Discovery" accepted at ICML 2025. We show that in the multivariate setting Bayesian model selection outperforms other methods in observational causal discovery tasks.
+- Mar 2025: Won the [G-Research Early Career Researcher Grant](https://www.gresearch.com/news/g-research-march-2025-grant-winners/).
 - Jan 2025: "A Meta-Learning Approach to Bayesian Causal Discovery" accepted at ICLR 2025. We propose a neural process that enables a foundation model like approach for causal discovery, trained entirely on synthetic data.
 - May - Nov 2024: Completed an internship at Amazon AGI Foundations working on scaling neural network architectures while preserving feature learning.
